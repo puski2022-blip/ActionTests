@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+requests
+pytest
+pytest-mock
+requests-mock
+httpx
